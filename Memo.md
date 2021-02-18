@@ -69,5 +69,4 @@ https://github.com/fireship-io/223-electron-screen-recorder
 - https://github.com/eknkc/basex
 - https://developer.gnome.org/libsecret/0.20/c-examples.html#c-schema-example
 - https://github.com/sorah/envchain
-- https://terurou.hateblo.jp/entry/2020/07/28/195634
 - https://wp.jmuk.org/2020/09/09/zig%E8%A8%80%E8%AA%9E%E3%81%A7toml%E3%83%91%E3%83%BC%E3%82%B5%E3%82%92%E6%9B%B8%E3%81%84%E3%81%A6%E3%81%BF%E3%81%9F/
