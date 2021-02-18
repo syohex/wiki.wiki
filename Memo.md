@@ -21,7 +21,6 @@ http://peter.michaux.ca/articles/scheme-from-scratch-bootstrap-v0_1-integers
 
 Links
 - https://blog.scottlogic.com/2019/05/17/webassembly-compiler.html
-- https://github.com/dtan4/yaml2dirs
 - https://arzg.github.io/lang/ Make a language
 
 ## Qt
