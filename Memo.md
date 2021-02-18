@@ -33,7 +33,6 @@ Creating MP3 player for study
 
 ## LeetCode
 
-- https://leetcode.com/problems/house-robber/
 - https://1kohei1.com/leetcode/
 
 ## English Study
