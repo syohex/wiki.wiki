@@ -35,6 +35,10 @@ https://doc.qt.io/qt-5/qtexamplesandtutorials.html
 
 Creating MP3 player for study
 
+### QML video tutorials
+
+https://www.youtube.com/playlist?list=PL6CJYn40gN6hUXoYdyn4DHUTXfcVDJcfB
+
 ## LeetCode
 
 - https://1kohei1.com/leetcode/
