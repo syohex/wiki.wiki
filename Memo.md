@@ -63,6 +63,10 @@ https://github.com/fireship-io/223-electron-screen-recorder
 - https://cstack.github.io/db_tutorial/
 - https://github.com/rui314/chibicc
 
+### vcpkg
+
+- Quick Start https://github.com/microsoft/vcpkg/blob/master/docs/index.md
+
 ## Design
 
 - https://terurou.hateblo.jp/entry/2020/07/28/195634
