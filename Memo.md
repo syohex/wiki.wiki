@@ -67,6 +67,10 @@ https://github.com/fireship-io/223-electron-screen-recorder
 - https://cstack.github.io/db_tutorial/
 - https://github.com/rui314/chibicc
 
+## F#
+
+- https://swlaschin.gitbooks.io/fsharpforfunandprofit/content/
+
 ### vcpkg
 
 - Quick Start https://github.com/microsoft/vcpkg/blob/master/docs/index.md
